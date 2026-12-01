@@ -11,13 +11,13 @@ A quick reference for handy tools that work by tweaking a GitHub URL (or visitin
 
 ---
 ## UI Skill for cluade
-npx skills add https://github.com/pbakaus/impeccable --skill impeccable
-npx skills add https://github.com/shadcn/improve --skill improve
-npx skills add https://github.com/raphaelsalaja/skill --skill 12-principles-of-animation
-npx skills add https://github.com/Dammyjay93/interface-design --skill interface-design
-npx skills add https://github.com/nextlevelbuilder/ui-ux-pro-max-skill --skill ui-ux-pro-max
-npx skills add https://github.com/anthropics/skills --skill frontend-design
-npx skills add https://github.com/ibelick/skills --skill ui-skills-root
+`npx skills add https://github.com/pbakaus/impeccable --skill impeccable`
+`npx skills add https://github.com/shadcn/improve --skill improve`
+`npx skills add https://github.com/raphaelsalaja/skill --skill 12-principles-of-animation`
+`npx skills add https://github.com/Dammyjay93/interface-design --skill interface-design`
+`npx skills add https://github.com/nextlevelbuilder/ui-ux-pro-max-skill --skill ui-ux-pro-max`
+`npx skills add https://github.com/anthropics/skills --skill frontend-design`
+`npx skills add https://github.com/ibelick/skills --skill ui-skills-root`
 
 ---
 
