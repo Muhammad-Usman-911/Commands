@@ -19,6 +19,7 @@ A quick reference for handy tools that work by tweaking a GitHub URL (or visitin
 `npx skills add https://github.com/anthropics/skills --skill frontend-design`
 `npx skills add https://github.com/ibelick/skills --skill ui-skills-root`
 
+Use Icon Skill as `https://icons8.com/icons` - `https://www.flaticon.com/`
 ---
 
 ## 1. GitReverse
